@@ -1,5 +1,5 @@
 import { WebSocketServer, WebSocket } from 'ws';
-import type { WSMessage, RegData, CreateGameData, JoinGameData, StartGameData, AnswerData } from './types.js';
+import type { WSMessage } from './types.js';
 import { send } from './helpers.js';
 import {
   handleReg,
